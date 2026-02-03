@@ -1,0 +1,30 @@
+commit ea90cb381e3904552e7346cd2306f725f0d8d18c
+Merge: 0e7b466 b10405e
+Author: Junmar Isip <junmarisip@gmail.com>
+Date:   Mon Feb 2 16:58:41 2026 -0800
+
+    Resolved merge conflict
+
+commit b10405ec9b11e93293046d2d095f2bb0053a038b
+Author: Junmar Isip <junmarisip@gmail.com>
+Date:   Mon Feb 2 16:51:04 2026 -0800
+
+    Added favorite movie
+
+commit 0e7b46699344906c0c34ba81ea1c286fdcd1eda6
+Author: Junmar Isip <junmarisip@gmail.com>
+Date:   Mon Feb 2 16:47:22 2026 -0800
+
+    Added favorite food
+
+commit 3790730dccb1e84fe0e6dbe86e263bbf07fe7d17
+Author: Junmar Isip <junmarisip@gmail.com>
+Date:   Mon Feb 2 16:18:52 2026 -0800
+
+    Filled in information
+
+commit 1d2bfc0c7ca5c63bb12bd6add9fed720c852ae70
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Aug 28 01:13:39 2024 -0700
+
+    Added index.html
